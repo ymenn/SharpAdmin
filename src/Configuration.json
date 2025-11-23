@@ -1,0 +1,10 @@
+{
+    "Database": {
+        "SchemaVersion": 1,
+        "Host": "localhost",
+        "Port": 3306,
+        "Name": "",
+        "Username": "",
+        "Password": ""
+    }
+}
